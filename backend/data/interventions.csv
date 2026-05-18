@@ -1,0 +1,21 @@
+student_index,risk_label,risk_probability,severity,recommended_interventions
+2,HIGH RISK,0.78553617,HIGH,Academic tutoring and remediation support
+17,HIGH RISK,0.782,HIGH,Attendance monitoring and parent meeting | Academic tutoring and remediation support
+8,HIGH RISK,0.75892806,HIGH,Attendance monitoring and parent meeting | Academic tutoring and remediation support
+7,HIGH RISK,0.752641,HIGH,Attendance monitoring and parent meeting | Academic tutoring and remediation support
+13,HIGH RISK,0.60247266,HIGH,Academic tutoring and remediation support
+16,HIGH RISK,0.5845083,MODERATE,Attendance monitoring and parent meeting | Academic tutoring and remediation support
+19,HIGH RISK,0.5609383,MODERATE,Attendance monitoring and parent meeting | Academic tutoring and remediation support
+3,LOW RISK,0.4456954,MODERATE,Academic tutoring and remediation support
+0,LOW RISK,0.4391682,MODERATE,Attendance monitoring and parent meeting | Behavioral counseling and time management support | Academic tutoring and remediation support
+11,LOW RISK,0.4333719,MODERATE,Attendance monitoring and parent meeting | Academic tutoring and remediation support
+18,LOW RISK,0.42049202,MODERATE,Attendance monitoring and parent meeting | Academic tutoring and remediation support
+1,LOW RISK,0.34350345,LOW,Attendance monitoring and parent meeting | Academic tutoring and remediation support
+10,LOW RISK,0.32270613,LOW,Attendance monitoring and parent meeting | Behavioral counseling and time management support | Academic tutoring and remediation support
+4,LOW RISK,0.30354336,LOW,Attendance monitoring and parent meeting | Academic tutoring and remediation support
+14,LOW RISK,0.28590134,LOW,Attendance monitoring and parent meeting | Academic tutoring and remediation support
+9,LOW RISK,0.25063768,LOW,Attendance monitoring and parent meeting | Academic tutoring and remediation support
+5,LOW RISK,0.24005218,LOW,Attendance monitoring and parent meeting | Academic tutoring and remediation support
+12,LOW RISK,0.23904638,LOW,Attendance monitoring and parent meeting | Academic tutoring and remediation support
+15,LOW RISK,0.17925856,LOW,Attendance monitoring and parent meeting | Academic tutoring and remediation support
+6,LOW RISK,0.16791765,LOW,Attendance monitoring and parent meeting | Academic tutoring and remediation support

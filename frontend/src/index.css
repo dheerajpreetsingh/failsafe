@@ -1,0 +1,117 @@
+/* =====================================================
+   GLOBAL RESET
+===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =====================================================
+   BODY
+===================================================== */
+
+body {
+
+    font-family:
+        Inter,
+        "Segoe UI",
+        sans-serif;
+
+    background:
+        linear-gradient(
+            to bottom right,
+            #f8fafc,
+            #eef2ff
+        );
+
+    color: #111827;
+
+    min-height: 100vh;
+
+    -webkit-font-smoothing: antialiased;
+
+    -moz-osx-font-smoothing: grayscale;
+}
+
+
+/* =====================================================
+   ROOT
+===================================================== */
+
+#root {
+
+    min-height: 100vh;
+}
+
+
+/* =====================================================
+   LINKS
+===================================================== */
+
+a {
+
+    text-decoration: none;
+
+    color: inherit;
+}
+
+
+/* =====================================================
+   BUTTONS
+===================================================== */
+
+button {
+
+    font-family: inherit;
+
+    cursor: pointer;
+
+    border: none;
+
+    outline: none;
+}
+
+
+/* =====================================================
+   INPUTS
+===================================================== */
+
+input {
+
+    font-family: inherit;
+
+    outline: none;
+}
+
+
+/* =====================================================
+   SCROLLBAR
+===================================================== */
+
+::-webkit-scrollbar {
+
+    width: 10px;
+}
+
+
+::-webkit-scrollbar-track {
+
+    background: #e5e7eb;
+}
+
+
+::-webkit-scrollbar-thumb {
+
+    background: #94a3b8;
+
+    border-radius: 10px;
+}
+
+
+::-webkit-scrollbar-thumb:hover {
+
+    background: #64748b;
+}
